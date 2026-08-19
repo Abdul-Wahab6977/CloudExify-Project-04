@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurelia — Fine Dining, Reimagined</title>
+<meta name="description" content="Order from Aurelia's seasonal fine dining menu — track your order in real time.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<!-- App styles -->
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ============================== NAVBAR ============================== -->
+<nav class="aurelia-navbar" id="mainNavbar">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="#" class="aurelia-brand">AUR<span>E</span>LIA</a>
+
+    <div class="d-none d-lg-flex">
+      <a href="#menu" class="nav-link-custom">Menu</a>
+      <a href="#about" class="nav-link-custom">About</a>
+      <a href="#myOrders" class="nav-link-custom">My Orders</a>
+    </div>
+
+    <div class="d-flex align-items-center gap-2">
+      <div id="navAuthSlot"></div>
+      <button class="cart-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Open cart">
+        <i class="bi bi-bag"></i>
+        <span class="cart-badge d-none" id="cartBadge">0</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================== HERO ============================== -->
+<header class="hero">
+  <div class="container text-center position-relative">
+    <div class="hero-eyebrow mb-4">Est. 2026 &nbsp;·&nbsp; Contemporary Fine Dining</div>
+    <h1 class="hero-title mb-4">An Evening,<br><em>Delivered to You.</em></h1>
+    <p class="hero-sub mx-auto mb-5">Seasonal plates, precise technique, and a dining room that now fits in your pocket. Browse tonight's menu and order ahead — we'll have it ready.</p>
+    <div class="hero-actions d-flex gap-3 justify-content-center">
+      <a href="#menu" class="btn btn-gold btn-lg px-4">View Menu</a>
+      <a href="#about" class="btn btn-outline-gold btn-lg px-4">Our Story</a>
+    </div>
+  </div>
+  <div class="hero-scroll-cue"><span>Scroll</span><span class="scroll-line"></span></div>
+</header>
+
+<!-- ============================== MENU ============================== -->
+<section id="menu" class="py-5 py-lg-6">
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <div class="section-eyebrow mb-2">Tonight's Selection</div>
+      <h2 class="section-title font-display">The Menu</h2>
+      <div class="gold-divider"><i class="bi bi-diamond-fill"></i></div>
+    </div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+      <div id="categoryFilters" class="d-flex flex-wrap"></div>
+      <div class="search-wrap">
+        <i class="bi bi-search"></i>
+        <input type="text" id="menuSearch" class="search-input" placeholder="Search dishes…">
+      </div>
+    </div>
+
+    <div class="row" id="menuGrid">
+      <!-- Menu cards injected by js/menu.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ABOUT / SIGNATURE STRIP ============================== -->
+<section id="about" class="py-5 border-top border-bottom" style="border-color: var(--border) !important; background: var(--bg-elevated);">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="section-eyebrow mb-2">Our Philosophy</div>
+        <h2 class="section-title font-display mb-4">Precision, Plated.</h2>
+        <p class="text-muted-custom mb-4" style="font-size:1.02rem; line-height:1.8;">
+          Every dish at Aurelia begins with a single ingredient at its peak — then everything else is decided around it. Our kitchen changes with the seasons, not the calendar, and our ordering system was built the same way: fast, honest, and out of your way.
+        </p>
+        <div class="row g-4">
+          <div class="col-6">
+            <div class="hero-eyebrow font-mono" style="font-size:2rem; color:var(--gold);">14</div>
+            <div class="text-muted-custom small">Signature dishes, rotated seasonally</div>
+          </div>
+          <div class="col-6">
+            <div class="hero-eyebrow font-mono" style="font-size:2rem; color:var(--gold);">100%</div>
+            <div class="text-muted-custom small">Orders tracked in real time</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://picsum.photos/seed/aureliakitchen/900/700" class="w-100 rounded" style="border-radius:18px; border:1px solid var(--border);" alt="Aurelia kitchen">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== MY ORDERS ============================== -->
+<section id="myOrders" class="py-5">
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <div class="section-eyebrow mb-2">Your History</div>
+      <h2 class="section-title font-display">My Orders</h2>
+      <div class="gold-divider"><i class="bi bi-diamond-fill"></i></div>
+    </div>
+    <div class="mx-auto" style="max-width: 720px;" id="myOrdersList">
+      <!-- Orders injected by js/orders.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="aurelia-footer">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <div class="col-md-4">
+        <div class="aurelia-brand mb-2" style="font-size:1.4rem;">AUR<span>E</span>LIA</div>
+        <p class="text-muted-custom small mb-0"> 1 Clifton Colony Lane, Attock District<br>Open daily, 5 PM – 12 AM</p>
+      </div>
+      <div class="col-md-4">
+        <div class="section-eyebrow mb-2" style="font-size:0.62rem;">Navigate</div>
+        <div class="d-flex flex-column gap-1">
+          <a href="#menu" class="text-muted-custom small">Menu</a>
+          <a href="#myOrders" class="text-muted-custom small">My Orders</a>
+          <a href="login.html" class="text-muted-custom small">Sign In</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="section-eyebrow mb-2" style="font-size:0.62rem;">CloudExify Internship</div>
+        <p class="text-muted-custom small mb-0">Full Stack Project — Month 2, Project 4.<br>Built with Bootstrap 5 &amp; Supabase.</p>
+      </div>
+    </div>
+    <hr class="my-4" style="border-color: var(--border);">
+    <p class="text-center text-muted-custom small mb-0">© 2026 Aurelia. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============================== CART OFFCANVAS ============================== -->
+<div class="offcanvas offcanvas-end offcanvas-aurelia" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>Your Order</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartEmptyState" class="text-center py-5 text-muted-custom flex-grow-1 d-flex flex-column justify-content-center">
+      <i class="bi bi-bag-x display-4 text-gold-muted mb-3"></i>
+      <p class="mb-0">Your cart is empty.<br>Add something delicious from the menu.</p>
+    </div>
+    <div id="cartItemsList" class="flex-grow-1"></div>
+    <div id="cartFooter" class="d-none pt-3 mt-auto border-top" style="border-color: var(--border) !important;">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <span class="text-uppercase small text-muted-custom" style="letter-spacing:0.08em;">Total</span>
+        <span id="cartTotal" class="font-mono fs-4 text-gold">AED 0.00</span>
+      </div>
+      <button class="btn btn-gold w-100 py-2" id="checkoutBtn" onclick="placeOrder()">
+        <i class="bi bi-lock-fill me-2"></i>Place Order
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== ORDER CONFIRMATION MODAL ============================== -->
+<div class="modal fade" id="orderConfirmModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-aurelia text-center p-4">
+      <div class="modal-body">
+        <div class="confirm-check"><i class="bi bi-check-lg"></i></div>
+        <h3 class="font-display mb-2">Order Confirmed</h3>
+        <p class="text-muted-custom mb-4">Thank you — your order has been sent to the kitchen.</p>
+        <div class="d-flex justify-content-center gap-4 mb-4">
+          <div>
+            <div class="text-uppercase small text-muted-custom" style="font-size:0.65rem; letter-spacing:0.1em;">Order</div>
+            <div class="font-mono text-gold fs-5" id="confirmOrderId">#00000</div>
+          </div>
+          <div>
+            <div class="text-uppercase small text-muted-custom" style="font-size:0.65rem; letter-spacing:0.1em;">Total</div>
+            <div class="font-mono fs-5" id="confirmOrderTotal">AED 0.00</div>
+          </div>
+        </div>
+        <button class="btn btn-gold px-4" data-bs-dismiss="modal">Continue Browsing</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toasts -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+<!-- ============================== SCRIPTS ============================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/orders.js"></script>
+<script>
+  // Navbar solid-on-scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNavbar').classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    loadMenu();
+    renderNavAuthState();
+    loadMyOrders();
+
+    const { data: { user } } = await supabaseClient.auth.getUser();
+    if (user) subscribeToMyOrders(user.id);
+  });
+</script>
+</body>
+</html>
