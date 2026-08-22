@@ -99,7 +99,7 @@ Every order a customer places is written straight into the database and appears 
 
 | Menu Page | Cart | Admin Dashboard |
 |---|---|---|
-| ![Menu](D:\Internships\CloudExify\Aurelia Restaurant\Screenshots\Menu.png) | ![Cart](D:\Internships\CloudExify\Aurelia Restaurant\Screenshots\Cart.png) | ![Admin](D:\Internships\CloudExify\Aurelia Restaurant\Screenshots\Admin Dashboard.png) |
+| ![Menu](Screenshots/Menu.png) | ![Cart](Screenshots/Cart.png) | ![Admin](Screenshots/Admin.png) |
 
 <br>
 
