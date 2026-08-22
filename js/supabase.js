@@ -8,7 +8,6 @@
 // ⚠️ REPLACE THESE TWO VALUES with your own project's values.
 // Find them in your Supabase dashboard → Settings → API
 // Only ever use the "anon public" key here — never the service_role secret key.
-
 const SUPABASE_URL = 'https://mrlcwwfujyupmyupacib.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_kI744zfVFAHkSIhZ8igD-Q_wrxgz_9m';
 

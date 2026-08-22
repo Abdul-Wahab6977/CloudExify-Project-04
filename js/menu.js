@@ -72,7 +72,7 @@ function renderMenu() {
   grid.innerHTML = items.map((item, idx) => `
     <div class="col-md-6 col-lg-4 menu-card-col" style="--stagger:${idx % 6}">
       <div class="menu-card">
-        <div class="menu-card-img" style="background-image:url('${escapeHtml(item.image_url || 'https://picsum.photos/seed/plate/600/450')}')">
+        <div class="menu-card-img" style="background-image:url('${escapeHtml(item.image_url || 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=800&h=600&q=80')}')">
           <span class="menu-card-category">${escapeHtml(item.category)}</span>
         </div>
         <div class="menu-card-body">

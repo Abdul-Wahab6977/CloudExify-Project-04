@@ -97,8 +97,6 @@ Every order a customer places is written straight into the database and appears 
 
 ## 📸 Screenshots
 
-> 📌 *Replace this section with real screenshots before submitting — add your images to a `screenshots/` folder and update the paths below.*
-
 | Menu Page | Cart | Admin Dashboard |
 |---|---|---|
 | ![Menu](screenshots/menu.png) | ![Cart](screenshots/cart.png) | ![Admin](screenshots/admin.png) |
@@ -218,7 +216,7 @@ python3 -m http.server 5500
 | 2 | On [vercel.com](https://vercel.com), **Add New Project** → import the repo |
 | 3 | Framework Preset: **Other** — leave Build Command & Output Directory blank |
 | 4 | Click **Deploy** |
-| 5 | Copy your live `*.vercel.app` link |
+| 5 | Copy your live `cloud-exify-project-04.vercel.app` link |
 | 6 | In Supabase → *Authentication → URL Configuration*, add that link to **both** Site URL and Redirect URLs |
 | 7 | Test the live link in an incognito window end-to-end |
 

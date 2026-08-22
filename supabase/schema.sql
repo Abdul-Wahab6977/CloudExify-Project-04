@@ -184,20 +184,20 @@ alter publication supabase_realtime add table orders;
 -- 5. SEED DATA — sample fine-dining menu so the app isn't empty on first run
 -- ----------------------------------------------------------------------------
 insert into menu_items (name, description, price, category, image_url, available) values
-('Seared Foie Gras', 'Torched foie gras, brioche crisp, fig compote, aged balsamic reduction', 34.00, 'Starters', 'https://picsum.photos/seed/foiegras/600/450', true),
-('Heirloom Beet Carpaccio', 'Thin-sliced heirloom beets, whipped goat cheese, candied walnuts, micro basil', 22.00, 'Starters', 'https://picsum.photos/seed/beetcarpaccio/600/450', true),
-('Roasted Bone Marrow', 'Charred bone marrow, herb gremolata, sourdough toast, sea salt', 26.00, 'Starters', 'https://picsum.photos/seed/bonemarrow/600/450', true),
-('Wagyu Tenderloin', 'A5 wagyu, truffle jus, potato fondant, seasonal root vegetables', 88.00, 'Mains', 'https://picsum.photos/seed/wagyu/600/450', true),
-('Pan-Seared Chilean Sea Bass', 'Miso glazed sea bass, forbidden rice, baby bok choy, yuzu butter', 54.00, 'Mains', 'https://picsum.photos/seed/seabass/600/450', true),
-('Truffle Risotto', 'Carnaroli rice, black truffle, aged parmesan, white wine reduction', 42.00, 'Mains', 'https://picsum.photos/seed/trufflerisotto/600/450', true),
-('Braised Short Rib', 'Red wine braised short rib, celeriac purée, glazed pearl onions', 48.00, 'Mains', 'https://picsum.photos/seed/shortrib/600/450', true),
-('Lobster Thermidor', 'Whole lobster, cognac cream, gruyère gratin, chive oil', 62.00, 'Mains', 'https://picsum.photos/seed/lobsterthermidor/600/450', true),
-('Valrhona Chocolate Fondant', 'Warm dark chocolate fondant, salted caramel core, vanilla bean gelato', 18.00, 'Desserts', 'https://picsum.photos/seed/chocolatefondant/600/450', true),
-('Crème Brûlée', 'Madagascar vanilla custard, caramelised sugar crust, shortbread', 16.00, 'Desserts', 'https://picsum.photos/seed/cremebrulee/600/450', true),
-('Deconstructed Tiramisu', 'Espresso soaked ladyfinger, mascarpone cream, cocoa nib tuile', 17.00, 'Desserts', 'https://picsum.photos/seed/tiramisu/600/450', true),
-('Sommelier Wine Pairing', 'Curated three-glass pairing selected to complement your meal', 45.00, 'Beverages', 'https://picsum.photos/seed/winepairing/600/450', true),
-('Signature Old Fashioned', 'Small-batch bourbon, orange bitters, smoked cherry', 19.00, 'Beverages', 'https://picsum.photos/seed/oldfashioned/600/450', true),
-('Artisan Sparkling Water', 'San Pellegrino, fresh citrus', 6.00, 'Beverages', 'https://picsum.photos/seed/sparklingwater/600/450', true);
+('Seared Foie Gras', 'Torched foie gras, brioche crisp, fig compote, aged balsamic reduction', 34.00, 'Starters', 'https://images.unsplash.com/photo-1602492002092-bff0e3e730f2?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Heirloom Beet Carpaccio', 'Thin-sliced heirloom beets, whipped goat cheese, candied walnuts, micro basil', 22.00, 'Starters', 'https://images.unsplash.com/photo-1537785713284-0015ce8a145c?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Roasted Bone Marrow', 'Charred bone marrow, herb gremolata, sourdough toast, sea salt', 26.00, 'Starters', 'https://images.unsplash.com/photo-1597430123721-a0a4fe363a54?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Wagyu Tenderloin', 'A5 wagyu, truffle jus, potato fondant, seasonal root vegetables', 88.00, 'Mains', 'https://images.unsplash.com/photo-1558199141-391d935676f0?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Pan-Seared Chilean Sea Bass', 'Miso glazed sea bass, forbidden rice, baby bok choy, yuzu butter', 54.00, 'Mains', 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Truffle Risotto', 'Carnaroli rice, black truffle, aged parmesan, white wine reduction', 42.00, 'Mains', 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Braised Short Rib', 'Red wine braised short rib, celeriac purée, glazed pearl onions', 48.00, 'Mains', 'https://images.unsplash.com/photo-1602473812169-ede177b00aea?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Lobster Thermidor', 'Whole lobster, cognac cream, gruyère gratin, chive oil', 62.00, 'Mains', 'https://images.unsplash.com/photo-1632389879997-330b17bf1923?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Valrhona Chocolate Fondant', 'Warm dark chocolate fondant, salted caramel core, vanilla bean gelato', 18.00, 'Desserts', 'https://images.unsplash.com/photo-1608108132933-741a71c144ef?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Crème Brûlée', 'Madagascar vanilla custard, caramelised sugar crust, shortbread', 16.00, 'Desserts', 'https://images.unsplash.com/photo-1750437709423-4b7e3e49c21b?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Deconstructed Tiramisu', 'Espresso soaked ladyfinger, mascarpone cream, cocoa nib tuile', 17.00, 'Desserts', 'https://images.unsplash.com/photo-1713774788179-e36fc040d810?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Sommelier Wine Pairing', 'Curated three-glass pairing selected to complement your meal', 45.00, 'Beverages', 'https://images.unsplash.com/photo-1662712043044-a3a77bea58f8?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Signature Old Fashioned', 'Small-batch bourbon, orange bitters, smoked cherry', 19.00, 'Beverages', 'https://images.unsplash.com/photo-1635380673300-308e6a26c7e4?auto=format&fit=crop&w=800&h=600&q=80', true),
+('Artisan Sparkling Water', 'San Pellegrino, fresh citrus', 6.00, 'Beverages', 'https://images.unsplash.com/photo-1458945037814-389ec6994cbd?auto=format&fit=crop&w=800&h=600&q=80', true);
 
 -- ----------------------------------------------------------------------------
 -- 6. FIX FOR EXISTING ACCOUNTS — run this once if you registered any test

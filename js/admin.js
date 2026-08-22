@@ -166,7 +166,7 @@ async function loadAdminMenu() {
 
   tbody.innerHTML = items.map(item => `
     <tr>
-      <td><img src="${escapeHtml(item.image_url || 'https://picsum.photos/seed/plate/80/80')}" class="menu-thumb" alt=""></td>
+      <td><img src="${escapeHtml(item.image_url || 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=80&h=80&q=80')}" class="menu-thumb" alt=""></td>
       <td class="fw-semibold">${escapeHtml(item.name)}</td>
       <td>${escapeHtml(item.category)}</td>
       <td>${formatCurrency(item.price)}</td>
